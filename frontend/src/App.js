@@ -5,8 +5,7 @@ function App() {
   const [tasks, setTasks] = useState([]);
   const [text, setText] = useState("");
 
-  const API = "http://localhost:5000/tasks";
-
+  const API = "https://task-manager-070l.onrender.com/tasks";
   // Fetch tasks
   useEffect(() => {
     axios.get(API).then(res => setTasks(res.data));

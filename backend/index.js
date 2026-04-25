@@ -15,7 +15,7 @@ app.listen(5000, () => {
 });
 const mongoose = require("mongoose");
 
-mongoose.connect("mongodb+srv://bhushan:1234@cluster0.cj4k7ms.mongodb.net/?appName=Cluster0")
+mongoose.connect(process.env.MONGO_URI)
   .then(() => console.log("MongoDB connected"))
   .catch(err => console.log(err));
 
